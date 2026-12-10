@@ -33,7 +33,7 @@ python llm_call_report.py --json-only               # 只出 JSON
 测试用的也是标准库 `unittest`。
 
 ```bash
-python -m unittest discover -s tests     # 22 项，全部纯函数，毫秒级
+python -m unittest discover -s tests     # 23 项，全部纯函数，毫秒级
 ```
 
 ---
